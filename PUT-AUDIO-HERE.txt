@@ -1,0 +1,1 @@
+When you have the wedding MP3, place it in this folder and name it wedding-audio.mp3. Then uncomment/display the audio section in index.html as needed.

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#3b0b0b">
+  <title>शुभ विवाह निमंत्रण — ॐ प्रकाश शर्मा & अनीमा</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #210606;
+    }
+    body {
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .page {
+      width: 100%;
+      max-width: 1100px;
+      position: relative;
+      background: #210606;
+    }
+    .card {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    /* Audio control is hidden until an MP3 is added.
+       The card itself remains visually identical. */
+    .audio-area {
+      display: none;
+      position: absolute;
+      left: 50%;
+      bottom: 2.5%;
+      transform: translateX(-50%);
+      width: min(82%, 560px);
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: rgba(255, 248, 217, 0.96);
+      border: 2px solid #c39731;
+      box-shadow: 0 4px 18px rgba(0,0,0,.35);
+      text-align: center;
+      color: #5a1010;
+      font-family: "Nirmala UI", "Noto Sans Devanagari", sans-serif;
+    }
+    .audio-area h3 {
+      margin: 2px 0 8px;
+      font-size: 18px;
+    }
+    audio { width: 100%; }
+    @media (max-width: 600px) {
+      .audio-area { bottom: 1.5%; width: 90%; }
+      .audio-area h3 { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <img class="card" src="wedding-card.jpg" alt="शुभ विवाह निमंत्रण">
+    <section class="audio-area" id="audioArea">
+      <h3>🎵 विवाहको विशेष अडियो</h3>
+      <audio controls preload="none">
+        <source src="wedding-audio.mp3" type="audio/mpeg">
+      </audio>
+    </section>
+  </main>
+</body>
+</html>
